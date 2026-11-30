@@ -1,0 +1,48 @@
+Terms of Takumi, the Tak engine, and its networks
+=================================================
+
+Copyright (c) 2026 Yshan. All rights reserved.
+
+These terms cover the files of the repository github.com/abstractclass-org/tak-engine and of its releases, except
+the works of others that NOTICES.txt lists:
+
+- the engine's own code in tak-engine.wasm, tak-bot.wasm, tak-bot-batched.wasm and tak-eval.wasm: the changes to
+  KataGo and the code written for this engine
+- gpu_engine.mjs, practice_bot.mjs, cpu_evaluator.mjs and cpu_eval_worker.mjs
+- the networks (the .model-float16.bin files)
+- settings.cfg, manifest.json and the other text of the repository and its releases
+
+
+Permissions
+-----------
+
+- Mistak, the holder's Tak site, serves and runs these files.
+- A visitor to Mistak may run these files in the browser, as the site serves them.
+- No other right is granted. To copy, change, run, serve or distribute these files in any other way, you must have
+  written permission from the holder. To ask, open an issue in the repository.
+
+
+The engine's outputs
+--------------------
+
+The engine's outputs are what these files produce: analyses, moves, scores, win chances, draw chances, policies,
+ownership, and the review files that hold them.
+
+- You may keep, share and publish the outputs as analysis, for example the review of a game. Players and the sites
+  that the holder works with may do so too.
+- You must not use the outputs to train, distil or tune another model, network or engine, unless you have written
+  permission from the holder. To ask, open an issue in the repository.
+
+
+Works of others
+---------------
+
+The modules also contain works of others. NOTICES.txt lists them with their licences. KataGo's code stays under the
+MIT licence, and each other work stays under its own licence. These terms do not limit any of those licences.
+
+
+No warranty
+-----------
+
+The files are provided "as is", without warranty of any kind, express or implied. The holder is not liable for any
+claim, damage or other liability that comes from the files or from their use.
