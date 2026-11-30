@@ -1,0 +1,138 @@
+{
+  "game": "tak",
+  "repository": "abstractclass-org/tak-engine",
+  "tag": "engine-9b52e8d6e",
+  "engine": {
+    "name": "Takumi",
+    "build": "9b52e8d6e",
+    "protocol": "0.8.2",
+    "search": "9b52e8d6e",
+    "settings": {
+      "logDir": "analysis_logs",
+      "reportAnalysisWinratesAs": "BLACK",
+      "wideRootNoise": "0.04",
+      "ignorePreRootHistory": "true",
+      "maxVisits": "500",
+      "numAnalysisThreads": "1",
+      "numSearchThreadsPerAnalysisThread": "1",
+      "nnMaxBatchSize": "1",
+      "nnCacheSizePowerOfTwo": "10",
+      "nnMutexPoolSizePowerOfTwo": "17",
+      "nnRandomize": "true",
+      "staticScoreUtilityFactor": "0.00",
+      "dynamicScoreUtilityFactor": "0.00",
+      "numEigenThreadsPerModel": "1"
+    },
+    "sizes": {
+      "board": 6,
+      "policyChannels": 255
+    }
+  },
+  "assets": [
+    {
+      "file": "tak-engine.wasm",
+      "kind": "module",
+      "sha256": "f8424c0cf4e46590c2d3a4c9809ce6230bec9add307e56075c253865d22f12fc",
+      "bytes": 1388106,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "takumi-test-b4c256h4-s0-d0.model-float16.bin",
+      "kind": "model",
+      "sha256": "7fad23d0a16c355d750095f0d36646285e33da89a0962660fdf29bc6db69a4bb",
+      "bytes": 4539617,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2",
+      "displayName": "Takumi 0.0 Untrained Test",
+      "note": "A random network with no training, to test the engine's parts: its values and chosen moves mean nothing until the release of a trained network. The rules (which moves are legal and when a game ends) do not use it.",
+      "model": {
+        "name": "takumi-test-b4c256h4-s0-d0",
+        "trainingSamples": 0,
+        "dataRows": 0
+      }
+    },
+    {
+      "file": "settings.cfg",
+      "kind": "settings",
+      "sha256": "d24e613fcc71a2c0fba86009689f6a38de5f01604f60d9d69ccfd8ecb13dbf06",
+      "bytes": 1288,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "tak-bot.wasm",
+      "kind": "practice-module",
+      "sha256": "157e84079b00070d80a474e26b5779d44e9e3fbcfeea8da4f4f30dadb0d20503",
+      "bytes": 1661336,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2",
+      "interface": "0.1.3"
+    },
+    {
+      "file": "tak-bot-batched.wasm",
+      "kind": "practice-threaded-module",
+      "sha256": "a68d3cc7d251a6ee0f8982a8057c9bf7e672af10c2a1631fcfa336260d55bb1e",
+      "bytes": 1455320,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2",
+      "interface": "0.1.3"
+    },
+    {
+      "file": "tak-eval.wasm",
+      "kind": "practice-evaluator",
+      "sha256": "1b4c901f3450a679b88b991752134b48d3cda1ef9fcae49acf7b5497f89799be",
+      "bytes": 602903,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "practice_bot.mjs",
+      "kind": "practice-library",
+      "sha256": "1564fa41eabd315fe0bcdd6429144016ea0489307bf3b0356389532d881b1194",
+      "bytes": 7406,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "cpu_evaluator.mjs",
+      "kind": "cpu-evaluator-library",
+      "sha256": "2c76b1869faf93e5eca13e1e4d6a137e42c9bc24ea03c76ecec442cb4f88b066",
+      "bytes": 3921,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "cpu_eval_worker.mjs",
+      "kind": "cpu-evaluator-library",
+      "sha256": "f6c50a3eb0526f0bcee6dc6f96bb4242a66fdb37053b71e8fbbe35031a8e8d35",
+      "bytes": 2838,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "gpu_engine.mjs",
+      "kind": "gpu-library",
+      "sha256": "3127e1554a28b0f18427dbb85f605b0fe66d35303355706319d7e073d30e81d5",
+      "bytes": 18527,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "NOTICES.txt",
+      "kind": "notices",
+      "sha256": "210eb9537a6256abebc5c95142232ee9327667a18f888157dfa0067787d87419",
+      "bytes": 10736,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    },
+    {
+      "file": "LICENSE.txt",
+      "kind": "terms",
+      "sha256": "62b7cec12df087f06222f323dce502d5d398b73c53cd8aee65215b324186b6fb",
+      "bytes": 2073,
+      "build": "9b52e8d6e",
+      "protocol": "0.8.2"
+    }
+  ]
+}
